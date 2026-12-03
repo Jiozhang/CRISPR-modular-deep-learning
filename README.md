@@ -14,7 +14,7 @@ conda activate modcrisprUINUPACK
 ```
 ## 4. Navigate to the project directory
 ```bash
-cd ~/path/to/your/modcrisprUINUPACK
+cd ~/path/to/your/ModularCRISPROnlineToolNUPACK
 ```
 ## 5. Install the project dependencies from requirements.txt
 ```bash
