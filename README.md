@@ -26,10 +26,11 @@ conda activate modcrispr
 ```bash
 git clone https://github.com/Jiozhang/CRISPR-modular-deep-learning.git ~/path/to/your/modcrispr
 ```
-## Step 4: Navigate to the project directory
+## Step 4: Navigate to the project directory (if not already there)
 ```bash
 cd ~/path/to/your/modcrispr
 ```
+Replace `~/path/to/your/` with the actual path to the project directory. Skip this step if you are already in the project directory.
 ## Step 5: Install the project dependencies from requirements.txt
 ```bash
 pip install -r requirements.txt
