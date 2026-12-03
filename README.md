@@ -12,7 +12,7 @@ conda create -n modcrisprUIViennaRNA python=3.12.4 -y
 ```bash
 conda activate modcrisprUIViennaRNA
 ```
-## 4. Navigate to the project directory
+## 4. Navigate to the project directory (if not already there)
 ```bash
 cd ~/path/to/your/ModularCRISPROnlineToolViennaRNA
 ```
