@@ -12,10 +12,11 @@ conda create -n modcrisprUINUPACK python=3.12.4 -y
 ```bash
 conda activate modcrisprUINUPACK
 ```
-## 4. Navigate to the project directory
+## 4. Navigate to the project directory (if not already there)
 ```bash
 cd ~/path/to/your/ModularCRISPROnlineToolNUPACK
 ```
+Replace ~/path/to/your/ with the actual path to the project directory. Skip this step if you are already in the project directory.
 ## 5. Install the project dependencies from requirements.txt
 ```bash
 pip install -r requirements.txt
