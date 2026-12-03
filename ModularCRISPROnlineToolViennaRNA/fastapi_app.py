@@ -22,7 +22,7 @@ import optuna
 
 
 # shared ONLY for fine-tuned models
-from fine_tuned.shared.model_defs import (
+from custom_finetune.model_defs import (
     CNNBranch1,
     CNNBranch2,
     MLPBranch120,
@@ -36,14 +36,12 @@ app = FastAPI(title="Modular CRISPR Predictor")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 templates = Jinja2Templates(directory="templates")
 
-UPLOAD_DIR = "uploads"
 USER_MODEL_DIR = "user_models"
 GENERALIST_MODEL_PATH = "generalist_model_ViennaRNA.pt"
 
-os.makedirs(UPLOAD_DIR, exist_ok=True)
 os.makedirs(USER_MODEL_DIR, exist_ok=True)
 
-def register_fine_tuned_shared_classes():
+def register_generalist_model_classes():
     __main__.CNNBranch1 = CNNBranch1
     __main__.CNNBranch2 = CNNBranch2
     __main__.MLPBranch120 = MLPBranch120
@@ -561,7 +559,7 @@ def load_fine_tuned_resources(category_label: str, reaction_key: str) -> Dict[st
     features_module = importlib.import_module(f"{package_name}.features")
     config_module = importlib.import_module(f"{package_name}.config")
 
-    register_fine_tuned_shared_classes()
+    register_generalist_model_classes()
 
     model = torch.load(reaction_cfg["model_path"], map_location=DEVICE, weights_only=False)
     model.to(DEVICE)
@@ -1000,7 +998,7 @@ def fine_tune_on_real(
     return model, best_val
 
 # --------------------------------------------------
-# Routes: predefined reaction UI
+# Routes: custon fine-tuning reaction UI
 # --------------------------------------------------  
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
@@ -1140,7 +1138,7 @@ async def fine_tune_custom(request: Request):
             pin_memory=pin,
         )
 
-        register_fine_tuned_shared_classes()
+        register_generalist_model_classes()
 
         # Load the pretrained generalist model
         if not os.path.isfile(GENERALIST_MODEL_PATH):
@@ -1346,7 +1344,7 @@ async def predict_custom_model(request: Request):
         spacer_len = int(custom_spacer_len_raw)
         adapter = load_custom_finetune_adapter(custom_mode)
 
-        register_fine_tuned_shared_classes()
+        register_generalist_model_classes()
         model = torch.load(custom_model_path, map_location=DEVICE, weights_only=False)
         model.to(DEVICE)
         model.eval()
