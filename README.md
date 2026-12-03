@@ -16,7 +16,7 @@ conda activate modcrisprUINUPACK
 ```bash
 cd ~/path/to/your/ModularCRISPROnlineToolNUPACK
 ```
-Replace ~/path/to/your/ with the actual path to the project directory. Skip this step if you are already in the project directory.
+Replace `~/path/to/your/` with the actual path to the project directory. Skip this step if you are already in the project directory.
 ## 5. Install the project dependencies from requirements.txt
 ```bash
 pip install -r requirements.txt
