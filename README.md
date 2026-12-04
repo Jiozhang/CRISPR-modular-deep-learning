@@ -35,10 +35,10 @@ Replace `~/path/to/your/` with the actual path to the project directory. Skip th
 ```bash
 pip install -r requirements.txt
 ```
-## Step 6: Download the most updated NUPACK package (current Version 4.0.2.0) from https://www.nupack.org/, and unzip the folder in /Downloads
+## Step 6: Download the most updated NUPACK package (current Version 4.0.2.1) from https://www.nupack.org/, and unzip the folder in /Downloads
 ## Step 7: Install the NUPACK package
 ```bash
-python -m pip install -U nupack -f ~/Downloads/nupack-4.0.2.0/package
+python -m pip install -U nupack -f ~/Downloads/nupack-4.0.2.1/package
 ```
 ## Step 8: Install Jupyter (if not installed)
 ```bash
