@@ -3,14 +3,14 @@ This branch hosts a user-friendly web interface that enables users to fine-tune 
 # Installation guide
 The installation will take ~5 min on a regular desktop.
 
-## 1. Open the ModularCRISPROnlineToolViennaRNA folder in Visual Studio Code 
-## 2. Create a new virtual environment called modcrisprUIViennaRNA with Python 3.12.4
+## 1. Open the ModularCRISPRToolViennaRNA folder in Visual Studio Code 
+## 2. Create a new virtual environment called modcrisprViennaRNA with Python 3.12.4
 ```bash
-conda create --prefix ./modcrisprUIViennaRNA python=3.12.4 -y
+conda create --prefix ./modcrisprViennaRNA python=3.12.4 -y
 ```
-## 3. Activate the modcrisprUIViennaRNA environment
+## 3. Activate the modcrisprViennaRNA environment
 ```bash
-conda activate ./modcrisprUIViennaRNA
+conda activate ./modcrisprViennaRNA
 ```
 ## 4. Install the project dependencies from requirements.txt
 ```bash
@@ -18,6 +18,6 @@ pip install -r requirements.txt
 ```
 ## 5. Run the app
 ```bash
-modcrisprUIViennaRNA/bin/python -m uvicorn fastapi_app:app --reload
+modcrisprViennaRNA/bin/python -m uvicorn fastapi_app:app --reload
 ```
 ## 6. Go to http://127.0.0.1:8000 or any suggested address on your web browser and you should be ready to use the online version of this app
