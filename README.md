@@ -1,4 +1,4 @@
-This branch hosts an in silico tool for accessing individually trained and fine-tuned models that utilize thermodynamic features computed using NUPACK. 
+This branch hosts an in silico CRISPR activity prediction tool for accessing individually trained and fine-tuned models that utilize thermodynamic features computed using NUPACK. 
 
 # Installation guide
 The installation will take ~5 min on a regular desktop.
