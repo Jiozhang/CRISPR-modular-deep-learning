@@ -69,7 +69,7 @@ git switch branchname
 ```bash
 jupyter notebook
 ```
-We have also developed an in silico tool that enables direct, sample-to-answer prediction across a wide range of CRISPR reactions. Users can select from individually trained models or fine-tuned models for prediction, or alternatively train a customized fine-tuned model by uploading their own dataset. The ViennaRNA-based version currently supports customized model fine-tuning using user-provided datasets. Please switch to the `Tool-deploy` or `Tool-deploy-ViennaRNA` branch for the source code of this tool. Demonstrations of the UI are provided below.
+We have also developed an in silico tool that enables direct, sample-to-answer prediction across a wide range of CRISPR reactions. Users can select from individually trained models or fine-tuned models for prediction, or alternatively train a customized fine-tuned model by uploading their own dataset. The ViennaRNA-based version currently supports customized model fine-tuning using user-provided datasets. Please switch to the `Tool-deploy` or `Tool-deploy-ViennaRNA` branch for the source code of this tool. Demonstrations of the prediction tool are provided below.
 
 <img width="1876" height="644" alt="image" src="https://github.com/user-attachments/assets/cab4d7e9-313b-4c88-acaf-afd9386ce66f" />
 
@@ -137,7 +137,7 @@ Make sure the lengths of input guide and target sequences are consistent with th
 
 <img width="1996" height="260" alt="image" src="https://github.com/user-attachments/assets/040bfdef-cb85-4d1c-86f6-a975d3dc0681" />
 
-## The installation guide for this UI is detailed in the README.md of `Tool-deploy` or `Tool-deploy-ViennaRNA` branch
+## The installation guide for this prediction tool is detailed in the README.md of `Tool-deploy` or `Tool-deploy-ViennaRNA` branch
 
 ## Bug Notice
 If you encounter **"AttributeError: Can't get attribute 'CNN_GNN_MLP_Fusion' on <module '__main__'>"** when executing **"Pytorch models-Single branches.ipynb"** files for loading the best single-branch models already existing in the folder, just simply **replace the class name "SINGLE_BRANCH_Only" (i.e., CNN1_Only, CNN2_Only, MLP_Only, GNN_Only) with "CNN_GNN_MLP_Fusion"**. The error happens because the original "best_SINGLE_BRANCH.pt" files were trained with class name unchanged.
