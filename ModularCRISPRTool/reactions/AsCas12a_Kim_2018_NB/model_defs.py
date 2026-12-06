@@ -41,7 +41,7 @@ class CNNBranch2(nn.Module):
         x = F.relu(self.fc(x))
         return x
     
-class MLPBranch(nn.Module):
+class MLPBranch17(nn.Module):
     """
     A single hidden layer MLP for 17D => output dimension mlp_dim.
     """
@@ -131,7 +131,7 @@ class CNN_GNN_MLP_Fusion(nn.Module):
       - CNNBranch1 => feat_cnn1
       - CNNBranch2 => feat_cnn2
       - GNNBranch  => feat_gnn
-      - MLPBranch => feat_mlp
+      - MLPBranch17 => feat_mlp
     Concat => dropout => final FC => 1
     """
     def __init__(self,
@@ -146,7 +146,7 @@ class CNN_GNN_MLP_Fusion(nn.Module):
         self.cnn_branch1 = CNNBranch1(filters1, kernel_size1, dense_units1)
         self.cnn_branch2 = CNNBranch2(filters2, kernel_size2, dense_units2)
         self.gnn_branch = GNNBranch(hidden_dim=gnn_hidden_dim)
-        self.mlp_branch = MLPBranch(input_dim=17, hidden_dim=mlp_hidden_dim)
+        self.mlp_branch = MLPBranch17(input_dim=17, hidden_dim=mlp_hidden_dim)
         
         # total dimension = (dense_units1 + dense_units2 + gnn_hidden_dim + mlp_hidden_dim)
         total_dim = dense_units1 + dense_units2 + gnn_hidden_dim + mlp_hidden_dim
