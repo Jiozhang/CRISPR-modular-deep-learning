@@ -1,4 +1,4 @@
-This branch hosts an in silico tool that enables users to fine-tune the provided generalist model using their own datasets, with thermodynamic features computed using ViennaRNA.
+This branch hosts an in silico CRISPR activity prediction tool that enables users to fine-tune the provided generalist model using their own datasets, with thermodynamic features computed using ViennaRNA.
 
 # Installation guide
 The installation will take ~5 min on a regular desktop.
